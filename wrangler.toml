@@ -1,0 +1,20 @@
+name = "atlas-store-bot"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+[vars]
+# Your numeric Telegram user ID (get it from @userinfobot or /id in the bot)
+ADMIN_ID = "PUT_YOUR_NUMERIC_TELEGRAM_ID_HERE"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "atlas_store"
+database_id = "PUT_YOUR_D1_DATABASE_ID_HERE"
+
+# Needed to continue large broadcasts and clean old data
+[triggers]
+crons = ["* * * * *"]
+
+# Secrets (set with: wrangler secret put NAME)
+#   BOT_TOKEN       -> token from @BotFather
+#   WEBHOOK_SECRET  -> any long random string
