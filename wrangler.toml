@@ -4,12 +4,12 @@ compatibility_date = "2024-11-01"
 
 [vars]
 # Your numeric Telegram user ID (get it from @userinfobot or /id in the bot)
-ADMIN_ID = "PUT_YOUR_NUMERIC_TELEGRAM_ID_HERE"
+ADMIN_ID = "7202615828"
 
 [[d1_databases]]
 binding = "DB"
 database_name = "atlas_store"
-database_id = "PUT_YOUR_D1_DATABASE_ID_HERE"
+database_id = "c29e6895-982a-4304-921b-9401a874e18f"
 
 # Needed to continue large broadcasts and clean old data
 [triggers]
