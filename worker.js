@@ -4,15 +4,15 @@
 //                    ADMIN_ID (var = owner's numeric Telegram ID)
 // =====================================================================
 
-const BRAND = { name: 'Atlas Store', username: 'AtlasStore_Bot', support: 'Support_Maruf' };
+const BRAND = { name: 'Atlas', username: '@AtlasStoreAppBot', support: 'Maruf_Support' };
 const CUR = 'USDT';
 const SEP = '\u2063'; // invisible separator used to join stock items inside one order row
 const DIV = '━━━━━━━━━━━━━━━━━━━━';
 
 const DEFAULT_CFG = {
-  store_name: BRAND.name,
-  bot_username: BRAND.username,
-  support: BRAND.support,
+  store_name: Atlas,
+  bot_username: @AtlasStoreAppBot,
+  support: @Maruf_Support,
   hours: '10:00 AM - 10:00 PM',
   hello: 'Hello! Welcome to your trusted Premium Subscription Store.',
   community_url: '',
