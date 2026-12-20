@@ -10,9 +10,9 @@ const SEP = '\u2063'; // invisible separator used to join stock items inside one
 const DIV = '━━━━━━━━━━━━━━━━━━━━';
 
 const DEFAULT_CFG = {
-  store_name: 'Atlas'
-  bot_username: 'AtlasStoreAppBot'
-  support: 'Maruf_Support'
+  store_name: 'Atlas',
+  bot_username: 'AtlasStoreAppBot',
+  support: 'Maruf_Support',
   hours: '10:00 AM - 10:00 PM',
   hello: 'Hello! Welcome to your trusted Premium Subscription Store.',
   community_url: '',
